@@ -53,6 +53,7 @@ section:not(:nth-child(odd))
     border-radius: 6px;
     font-family: sans-serif;
     font-size: 13px;
+    z-index: 100;
 }
 
 .nav a
