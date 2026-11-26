@@ -26,6 +26,7 @@ export default {
                 shadow: resolve(__dirname, 'src/shadow/index.html'),
                 house: resolve(__dirname, 'src/house/index.html'),
                 galaxy: resolve(__dirname, 'src/galaxy/index.html'),
+                scroll: resolve(__dirname, 'src/scroll/index.html'),
             }
         }
     },
